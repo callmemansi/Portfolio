@@ -1,0 +1,202 @@
+ * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            background-color: rgb(202, 217, 219);
+            color: rgb(0, 0, 0);
+            font-family: 'poppins', sans-serif;
+        }
+
+        .left {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .intro {
+            margin: 50px 30px 0;
+            width: auto;
+            font-size: 1.5rem;
+            margin-top: 50px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .intro-text h1{
+            text-align: center;
+            width: 100%;
+            font-size: 2.8rem;
+        }
+
+        .intro-text p, .contact-row {
+            text-align: left;
+        }
+
+        .role-line {
+            margin-top: 10px;
+
+        }
+
+        .lede {
+            margin-top: 10px;
+            font-size: 20px;
+        }
+
+        .contact-row {
+            margin-top: 20px;
+            font-size: 20px;
+            justify-content: space-between;
+        }
+
+        .contact-row a {
+       
+            text-decoration:none;
+            color: black;
+            justify-content: space-between;
+            margin-top: 10px;
+
+        }
+
+        .profile-picture img {
+
+            height: 400px;
+            width: 400px;
+        }
+
+        /* ========================= ABOUT ========================== */
+        .about-text {
+            font-size: 20px;
+            width: 80%;
+            margin-left: 30px;
+            margin-top: 5px;
+        }
+        #about h3, ul{
+            margin-left: 50px;
+            margin-top: 5px;
+            font-size: 20px;
+        }
+       
+
+        #about h2 {
+            font-size: 2rem;
+            margin-left: 30px;
+        }
+
+        .about-text strong {
+            font-weight: 600;
+        }
+
+        /* ========================= EDUCATION ========================== */
+        #education {
+            margin-left: 30px;
+            margin-top: 30px;
+
+        }
+
+        .edu-item {
+            font-size: 2rem;
+            margin-top: 20px;
+
+        }
+
+        .edu-item:last-child {
+            border-bottom: none;
+        }
+
+        .edu-title {
+            font-weight: 600;
+            font-size: 1.2rem;
+        }
+
+        .edu-sub {
+
+            font-size: 20px;
+            margin-top: 3px;
+        }
+
+        .edu-score {
+            font-family: 'Source Serif 4', serif;
+            font-weight: 600;
+            font-size: 1.1rem;
+
+        }
+
+        /*========================= SKILLS ========================== */
+
+        #skills {
+            margin-left: 30px;
+            margin-top: 30px;
+
+        }
+
+        .skill-groups {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+
+        .skill-group-label {
+            font-size: 20px;
+            margin-top: 20px;
+
+        }
+         .pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .pill {
+            font-size: 0.88rem;
+            padding: 6px 14px;
+            border: 1px solid black;
+            border-radius: 3px;
+            background:white;
+           
+        }
+
+         /* ========================= NOTE ========================== */
+        .note {
+            background:white;
+            border-left: 3px solid black;
+            padding: 18px 22px;
+            font-size: 1rem;
+            margin-top: 8px;
+            width: 60%;
+        }
+
+        /*========================= HOBBIES ==========================*/
+        #hobbies{
+             margin-left: 30px;
+            margin-top: 30px;
+        }
+
+        .hobby-list{
+            margin-top: 20px;
+        }
+        .hobby{
+            margin-bottom: 10px;
+        }
+
+        /*========================= FOOTER ==========================  */
+        footer{
+               margin-left: 30px;
+            margin-top: 30px;
+            font-size: 1.5rem;
+        }
+
+        footer div{
+            background-color: rgb(171, 148, 148);
+
+            width: 95%;
+           
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+       
+        hr{
+          border: 2px dashed black;
+          margin: 5px;
+
+        }
